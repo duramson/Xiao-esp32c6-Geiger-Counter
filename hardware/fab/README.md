@@ -3,9 +3,10 @@
 This folder holds the manufacturing output for ordering bare boards.
 
 > [!WARNING]
-> Preliminary and untested. No board from these files has been fabricated or
-> validated yet. The schematic and layout still need a cleanup pass. Do not assume
-> the output here is final.
+> First revision, with known bugs. Boards have been made from these files, and
+> the open [issues](https://github.com/duramson/Xiao-esp32c6-Geiger-Counter/issues)
+> list what is wrong with them and how to rework them. Do not order these files
+> as they are.
 
 ## What goes here
 

@@ -1,6 +1,5 @@
 # Rad2Light: Smart Geiger Counter (ESP32-C6)
 
-[![Firmware CI](https://github.com/duramson/rad2light/actions/workflows/firmware-ci.yml/badge.svg)](https://github.com/duramson/rad2light/actions/workflows/firmware-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
@@ -15,12 +14,13 @@ sane voltage derating across the high-voltage section.
 
 > [!WARNING]
 > **Work in progress.** This is an active hobby project, not a finished product.
-> The current hardware revision has not been fabricated or validated on real boards
-> yet, and the schematic and PCB layout still need a cleanup pass before they are
-> trustworthy. The firmware in this repo is bring-up and test code, not the final
-> application firmware. Treat everything here as a snapshot of the design as it
-> stands, and do not build the high-voltage section unless you know how to work
-> safely around ~400 V.
+> Boards of the current revision have been fabricated, and the design review
+> turned up several bugs, most of them in the high-voltage section. They are
+> tracked in the [issues](https://github.com/duramson/Xiao-esp32c6-Geiger-Counter/issues),
+> each with the rework for existing boards. Do not order the Gerbers as they are.
+> The firmware in this repo is bring-up and test code, not the final application
+> firmware, and it currently does not build against the C6 toolchain. Do not build
+> the high-voltage section unless you know how to work safely around ~400 V.
 
 > [!CAUTION]
 > This circuit generates roughly 400 V DC. That voltage can hurt you, and the HV
